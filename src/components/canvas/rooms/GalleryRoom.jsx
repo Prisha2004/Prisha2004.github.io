@@ -7,8 +7,8 @@ import { usePortfolio } from '../../../context/PortfolioContext';
 import { PROJECTS } from '../../../data/portfolioData';
 import { getProjectPlateTextures, getPaperTexture } from '../../../utils/sketchTextures';
 
-const FONT_REGULAR = '/fonts/CabinSketch-Regular.ttf';
-const FONT_BOLD = '/fonts/CabinSketch-Bold.ttf';
+const FONT_REGULAR = `${import.meta.env.BASE_URL}fonts/CabinSketch-Regular.ttf`;
+const FONT_BOLD = `${import.meta.env.BASE_URL}fonts/CabinSketch-Bold.ttf`;
 
 const PLATE_SPACING = 3.7;
 

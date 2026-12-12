@@ -7,8 +7,8 @@ import { usePortfolio } from '../../../context/PortfolioContext';
 import { PROFILE } from '../../../data/portfolioData';
 import { getWaveTexture, getSignalCapsuleTexture, getPaperTexture } from '../../../utils/sketchTextures';
 
-const FONT_REGULAR = '/fonts/CabinSketch-Regular.ttf';
-const FONT_BOLD = '/fonts/CabinSketch-Bold.ttf';
+const FONT_REGULAR = `${import.meta.env.BASE_URL}fonts/CabinSketch-Regular.ttf`;
+const FONT_BOLD = `${import.meta.env.BASE_URL}fonts/CabinSketch-Bold.ttf`;
 
 const SignalCapsule = ({ position, label, accent, onClick }) => {
   const [hovered, setHovered] = useState(false);

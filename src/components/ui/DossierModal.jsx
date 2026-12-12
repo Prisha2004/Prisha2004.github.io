@@ -12,7 +12,7 @@ const DossierModal = () => {
         <div className="modal-header">
           <div className="dossier-title-wrap">
             <img
-              src="/images/avatar-photo.jpg"
+              src={`${import.meta.env.BASE_URL}images/avatar-photo.jpg`}
               alt={PROFILE.name}
               className="dossier-avatar"
             />

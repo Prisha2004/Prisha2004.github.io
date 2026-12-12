@@ -6,12 +6,14 @@ import '../../shaders/StickerCrossfadeMaterial';
 import { getDefaultAvatarTexture } from '../../utils/sketchTextures';
 import { soundEngine } from '../../utils/soundEngine';
 
+const BASE = import.meta.env.BASE_URL;
+
 const POSE_FILES = {
-  base: '/images/avatar-sticker.webp',
-  blink: '/images/avatar-sticker-blink.webp',
-  hair: '/images/avatar-sticker-hair.webp',
-  wave: '/images/avatar-sticker-wave.webp',
-  think: '/images/avatar-sticker-think.webp',
+  base: `${BASE}images/avatar-sticker.webp`,
+  blink: `${BASE}images/avatar-sticker-blink.webp`,
+  hair: `${BASE}images/avatar-sticker-hair.webp`,
+  wave: `${BASE}images/avatar-sticker-wave.webp`,
+  think: `${BASE}images/avatar-sticker-think.webp`,
 };
 
 const IDLE_ACTIONS = ['hair', 'think', 'wave'];

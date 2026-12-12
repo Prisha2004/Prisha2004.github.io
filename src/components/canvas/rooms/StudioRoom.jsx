@@ -7,8 +7,8 @@ import { usePortfolio } from '../../../context/PortfolioContext';
 import { PUBLICATIONS } from '../../../data/portfolioData';
 import { getResearchScreenTexture, getPaperTexture } from '../../../utils/sketchTextures';
 
-const FONT_REGULAR = '/fonts/CabinSketch-Regular.ttf';
-const FONT_BOLD = '/fonts/CabinSketch-Bold.ttf';
+const FONT_REGULAR = `${import.meta.env.BASE_URL}fonts/CabinSketch-Regular.ttf`;
+const FONT_BOLD = `${import.meta.env.BASE_URL}fonts/CabinSketch-Bold.ttf`;
 
 const TOWER_RADIUS = 3.2;
 

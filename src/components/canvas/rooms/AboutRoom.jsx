@@ -13,8 +13,8 @@ import { getCloudTexture } from '../../../utils/sketchTextures';
 import AnimatedAvatarSticker from '../AnimatedAvatarSticker';
 import { soundEngine } from '../../../utils/soundEngine';
 
-const FONT_REGULAR = '/fonts/CabinSketch-Regular.ttf';
-const FONT_BOLD = '/fonts/CabinSketch-Bold.ttf';
+const FONT_REGULAR = `${import.meta.env.BASE_URL}fonts/CabinSketch-Regular.ttf`;
+const FONT_BOLD = `${import.meta.env.BASE_URL}fonts/CabinSketch-Bold.ttf`;
 
 /** Procedural 3D Origami Paper Airplane */
 const OrigamiPlane = ({ bankRef, pitchRef }) => {

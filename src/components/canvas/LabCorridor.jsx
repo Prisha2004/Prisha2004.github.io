@@ -14,8 +14,8 @@ import {
 import AnimatedAvatarSticker from './AnimatedAvatarSticker';
 import { soundEngine } from '../../utils/soundEngine';
 
-const FONT_REGULAR = '/fonts/CabinSketch-Regular.ttf';
-const FONT_BOLD = '/fonts/CabinSketch-Bold.ttf';
+const FONT_REGULAR = `${import.meta.env.BASE_URL}fonts/CabinSketch-Regular.ttf`;
+const FONT_BOLD = `${import.meta.env.BASE_URL}fonts/CabinSketch-Bold.ttf`;
 
 const CORRIDOR_LOOP = 64;
 
